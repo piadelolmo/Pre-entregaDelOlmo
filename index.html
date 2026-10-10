@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+
+        <a href="./index.html#">
+             <img src="./assets/img/logo.png" alt="Logo Principal" loading="lazy" class="logo">
+        </a>
+        
+        <nav class="menu">
+            <ul class="menu-principal">
+                <li><a href="./">Inicio</a></li>
+                <li><a href="#product">Prodoductos</a></li>
+                <li><a href="#review">Reseña</a></li>
+                <li><a href="#contact">Contacto</a></li>
+                <li><span class="material-symbols-outlined">
+shopping_cart
+</span></li>
+            </ul>
+        </nav>
+
+    </header>    
+        
+    
+    <main class="container-main">
+        <div>
+            <img src="./assets/img/fondo.png" alt="Dibujo Fondo" loading="lazy" class="fondo">
+         </div>
+        <div class="description">
+            <h1>Plantas y macetas</h1>
+             <p>Bienvenidos a nuestra tienda, el lugar donde encontras plantas & cosas lindas </p>
+         </div>
+         
+
+    </main>
+<!-- 
+    <nav class="aside">
+        <ul class="menu-categorias">
+            <li>Plantas de Interior</li>
+            <li>Plantas de Exterior</li>
+            <li>Macetas</li>
+        </ul>
+    </nav> -->
+    
+    <div class="container-product">
+        
+        <h2 id="product" class="description"></h2>
+        <h2>CONOCÉ NUESTROS PRODUCTOS</h2>
+        <h3>LOS MAS VENDIDOS</h3>
+
+        
+        <section id="product" class="product-container">
+            <article class="product-card">
+
+                <img src="./assets/img/limonero.jpeg" alt="Plantas de Exterior" loading="lazy" class="product-img" width="300" height="70%">
+
+                <div class="product-content">
+                    <span class="product-category">Exterior</span>
+
+                    <h4 class="product-title">Limonero</h4>
+
+                    <p class="product-description">Disfruta del aroma del azahar y de limones frescos en casa. Árbol frutal perfecto para terrazas y jardines con sol directo. ¡Fácil de cuidar y muy decorativo!</p>
+
+                    <p class="product-price">
+                        <span>Precio: $</span>
+                        <span>99.99</span>
+                    </p>
+
+                    <button type="button" class="product-button">Agregar al carrito</button>
+                </div>
+
+            </article>
+            
+            <article class="product-card">
+
+               <img src="./assets/img/cala.jpeg" alt="Plantas de Interior" loading="lazy" class="product-img" width="300" height="70%">
+
+               <div class="product-content">
+                  <span class="product-category">Interior</span>
+
+                   <h4 class="product-title">Spathiphyllum</h4>
+
+                   <p class="product-description">Elegante planta de interior que purifica el aire y florece en interiores. Ideal para lugares con luz indirecta y muy fácil de mantener. ¡Aporta frescura y estilo a cualquier rincón!</p>
+
+                   <p class="product-price">
+                        <span>Precio: $</span>
+                        <span>99.99</span>
+                    </p>
+
+                   <button type="button" class="product-button">Agregar al carrito</button>
+                </div>
+
+            </article>
+            
+            <article class="product-card">
+
+               <img src="./assets/img/maceta_aros.jpeg" alt="Macetas" loading="lazy" class="product-img" width="300" height="70%">
+
+               <div class="product-content">
+                  <span class="product-category">Macetas</span>
+
+                   <h4 class="product-title">Maceta Aros</h4>
+
+                   <p class="product-description">Maceta de diseño moderno y geométrico con textura de aros en relieve. Una pieza decorativa y minimalista, ideal para resaltar la belleza de tus plantas de interior.</p>
+
+                   <p class="product-price">
+                        <span>Precio: $</span>
+                        <span>99.99</span>
+                    </p>
+
+                   <button type="button" class="product-button">Agregar al carrito</button>
+                </div>
+
+            </article>
+        </section>    
+    </div>
+
+    
+    <section id="review" class="container-review">
+        <h2>NUESTROS CLIENTES</h2>
+
+        <div class="review-grid">
+            <article class="review-card">
+
+                <p>El embalaje fue impecable. La Monstera llegó súper sana, con hojas hermosas y enormes. ¡Vuelvo a comprar seguro!</p>
+
+                <span>ROCHI SORIA</span>
+                
+            </article>
+        
+            <article class="review-card">
+
+                <p>Compré un combo de suculentas y llegó rapidísimo. Las plantas están en perfecto estado y la atención por WhatsApp fue un 10.</p>
+
+                <span>TOMÁS LERNNER</span>
+
+            </article>
+        
+            <article class="review-card">
+
+                <p>La Sansevieria es hermosa y de gran calidad. El correo se demoró un día, pero la planta llegó impecable, gracias!</p>
+
+                <span>JOSEFINA DI LEO</span>
+
+            </article>
+        
+
+    </section>
+        
+    <section id="contacto" class="container-contact">
+        <h2>CONTACTANOS</h2>
+
+        <form>
+            <fieldset>
+                <legend>FORMULARIO DE CONTACTO</legend>
+                <div>
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name"" name="name" required>
+                </div>
+                <div>
+                    <label for="email">Email::</label>
+                    <input type="text" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </fieldset>
+            
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SILVESTRE Botanica. Todos los derechos reservados.</p>
+        <p>María Pía Del Olmo - Talento Tech</p>
+    </footer>
+
+</body>
+</html>
