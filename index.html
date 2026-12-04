@@ -6,6 +6,7 @@
     <title>E-commerce</title>
     <link rel="stylesheet" href="./css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script defer src="./js/products.js"></script>
 </head>
 <body>
 
@@ -21,9 +22,14 @@
                 <li><a href="#product">Prodoductos</a></li>
                 <li><a href="#review">Reseña</a></li>
                 <li><a href="#contact">Contacto</a></li>
-                <li><span class="material-symbols-outlined">
-shopping_cart
-</span></li>
+                <li class="shopping-cart">
+                    <a href="./pages/shopping-cart.html">
+                       <span class="material-symbols-outlined">
+                            shopping_cart
+                       </span>
+                       <span class="count" id="count"></span>
+                    </a>
+                </li>
             </ul>
         </nav>
 
@@ -33,7 +39,7 @@ shopping_cart
     <main class="container-main">
         <div>
             <img src="./assets/img/fondo.png" alt="Dibujo Fondo" loading="lazy" class="fondo">
-         </div>
+        </div>
         <div class="description">
             <h1>Plantas y macetas</h1>
              <p>Bienvenidos a nuestra tienda, el lugar donde encontras plantas & cosas lindas </p>
@@ -41,14 +47,7 @@ shopping_cart
          
 
     </main>
-<!-- 
-    <nav class="aside">
-        <ul class="menu-categorias">
-            <li>Plantas de Interior</li>
-            <li>Plantas de Exterior</li>
-            <li>Macetas</li>
-        </ul>
-    </nav> -->
+
     
     <div class="container-product">
         
@@ -71,7 +70,7 @@ shopping_cart
 
                     <p class="product-price">
                         <span>Precio: $</span>
-                        <span>99.99</span>
+                        <span>13000</span>
                     </p>
 
                     <button type="button" class="product-button">Agregar al carrito</button>
@@ -92,7 +91,7 @@ shopping_cart
 
                    <p class="product-price">
                         <span>Precio: $</span>
-                        <span>99.99</span>
+                        <span>10000</span>
                     </p>
 
                    <button type="button" class="product-button">Agregar al carrito</button>
@@ -113,7 +112,7 @@ shopping_cart
 
                    <p class="product-price">
                         <span>Precio: $</span>
-                        <span>99.99</span>
+                        <span>15000</span>
                     </p>
 
                    <button type="button" class="product-button">Agregar al carrito</button>
@@ -187,3 +186,9 @@ shopping_cart
 
 </body>
 </html>
+
+
+
+
+<!-- Vx.x.x -->
+ <!-- Version produccion pre-produccion desarrollo   -->
